@@ -63,15 +63,6 @@ Engineering controls - Administrative controls - PPE
 
 ------------------------------------------------------------------------
 
-## 📁 How to Use This Repository
-
-1.  Clone or download the files.
-2.  Open the Excel templates to customize your risk assessments.
-3.  Use the README.md as a project explanation in your GitHub portfolio.
-4.  Add new sheets or hazard entries as needed.
-
-------------------------------------------------------------------------
-
 ## 📝 Author
 
 **Marshal Onome Michael**\
